@@ -1,7 +1,7 @@
 import sys
 
-def student_d(name , USN , collage , city):
-    return name , USN , collage , city
+def student_d(name , USN , collage , city , email):
+    return name , USN , collage , city , email
 
 if __name__ == "__main__":
     name = sys.argv[1]
@@ -13,3 +13,4 @@ if __name__ == "__main__":
     print(" USN: ",USN)
     print(" your collage: ",collage)
     print(" city: ", city)
+    print("email :", email)
